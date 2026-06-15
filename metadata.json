@@ -1,0 +1,6 @@
+{
+  "name": "AMOR EM PEDAÇOS BQ",
+  "description": "Uma confeitaria de luxo com catálogo, compras, fidelidade e área administrativa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
